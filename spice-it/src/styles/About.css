@@ -1,0 +1,114 @@
+.about {
+  padding: 60px 5%;
+  background: linear-gradient(145deg, #e7dfd6, #ffffff);
+  text-align: center;
+  color: #4e3c1c;
+  position: relative;
+  overflow: hidden;
+}
+
+.animated-text {
+  font-size: 2.4em;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  animation: textPopIn 1.5s ease forwards;
+  opacity: 0;
+}
+
+.description {
+  max-width: 650px;
+  margin: auto;
+  font-size: 1.1em;
+  margin-bottom: 40px;
+  animation-delay: 0.6s;
+}
+
+/* Text fade and pop animation */
+@keyframes textPopIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.team-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  position: relative;
+  z-index: 1;
+}
+
+.team-card {
+  background: #fff8e5;
+  border-radius: 15px;
+  width: 280px;
+  box-shadow: 0 10px 25px rgba(193, 163, 98, 0.3);
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #5c4729;
+}
+
+.team-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(193, 163, 98, 0.5);
+}
+
+.team-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 4px solid #c9884a;
+}
+
+.team-card h3 {
+  font-size: 1.3em;
+  margin-bottom: 10px;
+  color: #6e511c;
+}
+
+.team-card p {
+  font-size: 1em;
+  font-weight: 400;
+  line-height: 1.5em;
+  padding: 0 10px;
+}
+
+/* Subtle background pattern with spice shadows */
+.about::before {
+  content: "";
+  position: absolute;
+  top: -60px;
+  right: -50px;
+  width: 180px;
+  height: 180px;
+  background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyV6sAwNJkmzO8Tz7w63Ea2GOXvOpRLZ3-7A&s") center/cover no-repeat;
+  opacity: 0.15;
+  filter: blur(2.5px);
+  transform: rotate(25deg);
+  z-index: 0;
+}
+
+.about::after {
+  content: "";
+  position: absolute;
+  bottom: -70px;
+  left: -70px;
+  width: 200px;
+  height: 200px;
+  background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6X2F_l1nLCH8Gksv7IwCs3--cAiXpXhNw2Q&s") center/cover no-repeat;
+  opacity: 0.15;
+  filter: blur(3px);
+  transform: rotate(-30deg);
+  z-index: 0;
+}
